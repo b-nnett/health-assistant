@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		200000000000000000000001 /* HealthAssistantApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000001 /* HealthAssistantApp.swift */; };
+		200000000000000000000002 /* AppShell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000002 /* AppShell.swift */; };
+		200000000000000000000003 /* GlassSurfaces.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000003 /* GlassSurfaces.swift */; };
+		200000000000000000000004 /* HealthModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000004 /* HealthModels.swift */; };
+		200000000000000000000005 /* HealthDataCatalog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000005 /* HealthDataCatalog.swift */; };
+		200000000000000000000006 /* HealthKitService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000006 /* HealthKitService.swift */; };
+		200000000000000000000007 /* HealthDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000007 /* HealthDashboardView.swift */; };
+		200000000000000000000008 /* HealthMetricDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000008 /* HealthMetricDetailView.swift */; };
+		200000000000000000000009 /* ChatThread.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000009 /* ChatThread.swift */; };
+		20000000000000000000000A /* AppChappie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000A /* AppChappie.swift */; };
+		20000000000000000000000B /* HealthContextBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000B /* HealthContextBuilder.swift */; };
+		20000000000000000000000C /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000C /* ChatView.swift */; };
+		20000000000000000000000D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 30000000000000000000000D /* Assets.xcassets */; };
+		200000000000000000000101 /* HealthDataCatalogTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000101 /* HealthDataCatalogTests.swift */; };
+		200000000000000000000102 /* HealthPeriodTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000102 /* HealthPeriodTests.swift */; };
+		200000000000000000000103 /* ChappieHarnessTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000103 /* ChappieHarnessTests.swift */; };
+		200000000000000000000104 /* ChatThreadPersistenceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 300000000000000000000104 /* ChatThreadPersistenceTests.swift */; };
+		200000000000000000000201 /* ChappieSDK in Frameworks */ = {isa = PBXBuildFile; productRef = E00000000000000000000002 /* ChappieSDK */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		400000000000000000000001 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 100000000000000000000101;
+			remoteInfo = HealthAssistant;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		300000000000000000000001 /* HealthAssistantApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthAssistantApp.swift; sourceTree = "<group>"; };
+		300000000000000000000002 /* AppShell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppShell.swift; sourceTree = "<group>"; };
+		300000000000000000000003 /* GlassSurfaces.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GlassSurfaces.swift; sourceTree = "<group>"; };
+		300000000000000000000004 /* HealthModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthModels.swift; sourceTree = "<group>"; };
+		300000000000000000000005 /* HealthDataCatalog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataCatalog.swift; sourceTree = "<group>"; };
+		300000000000000000000006 /* HealthKitService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthKitService.swift; sourceTree = "<group>"; };
+		300000000000000000000007 /* HealthDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDashboardView.swift; sourceTree = "<group>"; };
+		300000000000000000000008 /* HealthMetricDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthMetricDetailView.swift; sourceTree = "<group>"; };
+		300000000000000000000009 /* ChatThread.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatThread.swift; sourceTree = "<group>"; };
+		30000000000000000000000A /* AppChappie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppChappie.swift; sourceTree = "<group>"; };
+		30000000000000000000000B /* HealthContextBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthContextBuilder.swift; sourceTree = "<group>"; };
+		30000000000000000000000C /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		30000000000000000000000D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		30000000000000000000000E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		30000000000000000000000F /* HealthAssistant.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HealthAssistant.entitlements; sourceTree = "<group>"; };
+		300000000000000000000101 /* HealthDataCatalogTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthDataCatalogTests.swift; sourceTree = "<group>"; };
+		300000000000000000000102 /* HealthPeriodTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HealthPeriodTests.swift; sourceTree = "<group>"; };
+		300000000000000000000103 /* ChappieHarnessTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChappieHarnessTests.swift; sourceTree = "<group>"; };
+		300000000000000000000104 /* ChatThreadPersistenceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatThreadPersistenceTests.swift; sourceTree = "<group>"; };
+		300000000000000000000201 /* HealthAssistant.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HealthAssistant.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		300000000000000000000202 /* HealthAssistantTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HealthAssistantTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		500000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				200000000000000000000201 /* ChappieSDK in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		500000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		600000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				600000000000000000000004 /* HealthAssistant */,
+				600000000000000000000010 /* HealthAssistantTests */,
+				600000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		600000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000201 /* HealthAssistant.app */,
+				300000000000000000000202 /* HealthAssistantTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		600000000000000000000004 /* HealthAssistant */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000001 /* HealthAssistantApp.swift */,
+				600000000000000000000005 /* App */,
+				600000000000000000000006 /* Chat */,
+				600000000000000000000007 /* Design */,
+				600000000000000000000008 /* Health */,
+				600000000000000000000009 /* Persistence */,
+				60000000000000000000000A /* Supporting */,
+				30000000000000000000000D /* Assets.xcassets */,
+			);
+			path = HealthAssistant;
+			sourceTree = "<group>";
+		};
+		600000000000000000000005 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000002 /* AppShell.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		600000000000000000000006 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				30000000000000000000000A /* AppChappie.swift */,
+				30000000000000000000000B /* HealthContextBuilder.swift */,
+				30000000000000000000000C /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		600000000000000000000007 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000003 /* GlassSurfaces.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		600000000000000000000008 /* Health */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000004 /* HealthModels.swift */,
+				300000000000000000000005 /* HealthDataCatalog.swift */,
+				300000000000000000000006 /* HealthKitService.swift */,
+				300000000000000000000007 /* HealthDashboardView.swift */,
+				300000000000000000000008 /* HealthMetricDetailView.swift */,
+			);
+			path = Health;
+			sourceTree = "<group>";
+		};
+		600000000000000000000009 /* Persistence */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000009 /* ChatThread.swift */,
+			);
+			path = Persistence;
+			sourceTree = "<group>";
+		};
+		60000000000000000000000A /* Supporting */ = {
+			isa = PBXGroup;
+			children = (
+				30000000000000000000000E /* Info.plist */,
+				30000000000000000000000F /* HealthAssistant.entitlements */,
+			);
+			path = Supporting;
+			sourceTree = "<group>";
+		};
+		600000000000000000000010 /* HealthAssistantTests */ = {
+			isa = PBXGroup;
+			children = (
+				300000000000000000000101 /* HealthDataCatalogTests.swift */,
+				300000000000000000000102 /* HealthPeriodTests.swift */,
+				300000000000000000000103 /* ChappieHarnessTests.swift */,
+				300000000000000000000104 /* ChatThreadPersistenceTests.swift */,
+			);
+			path = HealthAssistantTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		100000000000000000000101 /* HealthAssistant */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000101 /* Build configuration list for PBXNativeTarget "HealthAssistant" */;
+			buildPhases = (
+				800000000000000000000001 /* Sources */,
+				500000000000000000000001 /* Frameworks */,
+				800000000000000000000002 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = HealthAssistant;
+			packageProductDependencies = (
+				E00000000000000000000002 /* ChappieSDK */,
+			);
+			productName = HealthAssistant;
+			productReference = 300000000000000000000201 /* HealthAssistant.app */;
+			productType = "com.apple.product-type.application";
+		};
+		100000000000000000000102 /* HealthAssistantTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000102 /* Build configuration list for PBXNativeTarget "HealthAssistantTests" */;
+			buildPhases = (
+				800000000000000000000003 /* Sources */,
+				500000000000000000000002 /* Frameworks */,
+				800000000000000000000004 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				400000000000000000000002 /* PBXTargetDependency */,
+			);
+			name = HealthAssistantTests;
+			productName = HealthAssistantTests;
+			productReference = 300000000000000000000202 /* HealthAssistantTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2600;
+				LastUpgradeCheck = 2600;
+				TargetAttributes = {
+					100000000000000000000101 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					100000000000000000000102 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = 100000000000000000000101;
+					};
+				};
+			};
+			buildConfigurationList = 700000000000000000000001 /* Build configuration list for PBXProject "HealthAssistant" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 600000000000000000000001;
+			packageReferences = (
+				E00000000000000000000001 /* XCLocalSwiftPackageReference "../chappy-sdk/ChappieSDK" */,
+			);
+			productRefGroup = 600000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				100000000000000000000101 /* HealthAssistant */,
+				100000000000000000000102 /* HealthAssistantTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		800000000000000000000002 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				20000000000000000000000D /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800000000000000000000004 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		800000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				200000000000000000000001 /* HealthAssistantApp.swift in Sources */,
+				200000000000000000000002 /* AppShell.swift in Sources */,
+				200000000000000000000003 /* GlassSurfaces.swift in Sources */,
+				200000000000000000000004 /* HealthModels.swift in Sources */,
+				200000000000000000000005 /* HealthDataCatalog.swift in Sources */,
+				200000000000000000000006 /* HealthKitService.swift in Sources */,
+				200000000000000000000007 /* HealthDashboardView.swift in Sources */,
+				200000000000000000000008 /* HealthMetricDetailView.swift in Sources */,
+				200000000000000000000009 /* ChatThread.swift in Sources */,
+				20000000000000000000000A /* AppChappie.swift in Sources */,
+				20000000000000000000000B /* HealthContextBuilder.swift in Sources */,
+				20000000000000000000000C /* ChatView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		800000000000000000000003 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				200000000000000000000101 /* HealthDataCatalogTests.swift in Sources */,
+				200000000000000000000102 /* HealthPeriodTests.swift in Sources */,
+				200000000000000000000103 /* ChappieHarnessTests.swift in Sources */,
+				200000000000000000000104 /* ChatThreadPersistenceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		400000000000000000000002 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 100000000000000000000101 /* HealthAssistant */;
+			targetProxy = 400000000000000000000001 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		900000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		900000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		900000000000000000000101 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HealthAssistant/Supporting/HealthAssistant.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HealthAssistant/Supporting/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthAI;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.healthassistant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		900000000000000000000102 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = HealthAssistant/Supporting/HealthAssistant.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = HealthAssistant/Supporting/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = HealthAI;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.healthassistant;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		900000000000000000000201 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HealthAssistantTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HealthAssistant.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HealthAssistant";
+			};
+			name = Debug;
+		};
+		900000000000000000000202 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.HealthAssistantTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/HealthAssistant.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/HealthAssistant";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000001 /* Build configuration list for PBXProject "HealthAssistant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				900000000000000000000001 /* Debug */,
+				900000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000101 /* Build configuration list for PBXNativeTarget "HealthAssistant" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				900000000000000000000101 /* Debug */,
+				900000000000000000000102 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000102 /* Build configuration list for PBXNativeTarget "HealthAssistantTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				900000000000000000000201 /* Debug */,
+				900000000000000000000202 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		E00000000000000000000001 /* XCLocalSwiftPackageReference "../chappy-sdk/ChappieSDK" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = "../chappy-sdk/ChappieSDK";
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		E00000000000000000000002 /* ChappieSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E00000000000000000000001 /* XCLocalSwiftPackageReference "../chappy-sdk/ChappieSDK" */;
+			productName = ChappieSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 100000000000000000000001 /* Project object */;
+}
